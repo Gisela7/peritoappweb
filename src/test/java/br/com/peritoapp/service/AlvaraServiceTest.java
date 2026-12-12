@@ -13,6 +13,7 @@ import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
 import static org.junit.jupiter.api.Assertions.*;
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.*;
 
 @ExtendWith(MockitoExtension.class)
@@ -49,6 +50,15 @@ class AlvaraServiceTest {
     }
 
     @Test
+    void naoDeveSalvarAlvaraNulo() {
+
+        assertThrows(IllegalArgumentException.class,
+                () -> alvaraService.salvar(null));
+
+        verify(alvaraRepository, never()).save(any());
+    }
+
+    @Test
     void naoDeveSalvarAlvaraSemNome() {
         alvara.setNome("");
 
@@ -81,6 +91,17 @@ class AlvaraServiceTest {
     @Test
     void naoDeveSalvarAlvaraComValorInvalido() {
         alvara.setValor(0.0);
+
+        assertThrows(IllegalArgumentException.class,
+                () -> alvaraService.salvar(alvara));
+
+        verify(alvaraRepository, never()).save(any());
+    }
+
+    @Test
+    void naoDeveSalvarAlvaraComValorNegativo() {
+
+        alvara.setValor(-100.00);
 
         assertThrows(IllegalArgumentException.class,
                 () -> alvaraService.salvar(alvara));
