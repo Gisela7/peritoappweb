@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F1F4F8;
+}
+
+header {
+    background-color: #1E2D46;
+    color: white;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.perito-container {
+    background-color: white;
+    width: 480px;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.perito-container h2 {
+    color: #1E2D46;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.perito-container p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+input {
+    height: 44px;
+    border: 1px solid #CBD5E0;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    height: 48px;
+    background-color: #315B91;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1E2D46;
+}
+
+footer {
+    color: #718096;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 600px) {
+    .perito-container {
+        width: 100%;
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}

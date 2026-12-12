@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Listagem de Peritos - PeritoApp</title>
+
+    <link rel="stylesheet" href="css/listagem-peritos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>LISTAGEM DE PERITOS</h1>
+    </header>
+
+    <main>
+
+        <section class="listagem-container">
+
+            <h2>Peritos cadastrados</h2>
+
+            <p>Consulte os peritos registrados no sistema.</p>
+
+            <div class="tabela-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>CPF</th>
+                            <th>E-mail</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabelaPeritos">                       
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <button class="btn-voltar" onclick="history.back()">Voltar</button>
+
+            <footer>
+                PeritoApp © 2026 – Sistema de Gestão de Perícias
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="js/listagem-peritos.js"></script>
+
+</body>
+</html>

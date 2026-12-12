@@ -1,0 +1,12 @@
+spring.application.name=peritoappweb
+
+# Configuração do banco de dados MySQL
+spring.datasource.url=jdbc:mysql://localhost:3306/peritos?serverTimezone=UTC
+spring.datasource.username=SEU_USUARIO_MYSQL
+spring.datasource.password=SUA_SENHA_MYSQL
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# Configuração do JPA e Hibernate
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Dashboard - PeritoApp</title>
+
+        <link rel="stylesheet" href="css/dashboard.css">
+    </head>
+
+    <body>
+
+        <div class="dashboard">
+
+            <aside class="menu-lateral">
+
+                <h2>PeritoApp</h2>
+
+                <nav>
+                    <a href="dashboard.html" class="ativo">Dashboard</a>
+                    <a href="cadastro-perito.html">Cadastro de Perito</a>
+                    <a href="listagem-peritos.html">Listagem de Peritos</a>
+                    <a href="cadastro-alvara.html">Cadastro de Alvará</a>
+                    <a href="dashboard.html">Relatório de Alvarás</a>
+                    <a href="#" id="linkSair">Sair</a>
+                </nav>
+
+            </aside>
+
+            <main class="conteudo">
+
+                <header>
+                    <h1>Relatório de Alvarás</h1>
+                    <p id="usuarioInfo"></p>
+                </header>
+
+                <section class="indicadores">
+
+                    <div class="card">
+                        <h3>Total de Alvarás</h3>
+                        <p id="totalAlvaras">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Alvarás Pagos</h3>
+                        <p id="alvarasPagos">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Alvarás Pendentes</h3>
+                        <p id="alvarasPendentes">0</p>
+                    </div>
+
+                </section>
+
+                <section class="relatorio">
+
+                    <h2>Alvarás cadastrados</h2>
+
+                    <div class="tabela-container">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Nome</th>
+                                    <th>Tipo</th>
+                                    <th>Processo</th>
+                                    <th>Valor</th>
+                                    <th>Data</th>
+                                    <th>Pago</th>
+                                    <th>Ações</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tabelaAlvaras">
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+                <footer>
+                    PeritoApp © 2026 – Sistema de Gestão de Perícias | Versão 1.0.0
+                </footer>
+
+            </main>
+
+        </div>
+
+        <script src="js/dashboard.js"></script>
+
+    </body>
+</html>
